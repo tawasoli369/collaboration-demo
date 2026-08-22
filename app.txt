@@ -1,2 +1,4 @@
 Collaboration Demo Project
 Version 1.0
+
+This project demonstrates how a new feature can be proposed through a GitHub Issue, implemented on a dedicated branch, and submitted through a Pull Request for review and collaboration.
