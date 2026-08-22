@@ -3,9 +3,9 @@
 This project is used to practice Git and GitHub collaboration workflows.
 
 ## How to contribute
-- Open an issue
-- Create a branch
-- Submit a pull request
+- Open an issue to describe the change you want to make
+- Create a branch to work on the change separately
+- Submit a pull request so the change can be reviewed before merging
 
 ## Project workflow
 
